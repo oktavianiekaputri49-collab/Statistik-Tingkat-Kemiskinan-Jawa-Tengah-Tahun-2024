@@ -1,0 +1,104 @@
+📊 Statistik Tingkat Kemiskinan Jawa Tengah Tahun 2024
+Deskripsi Project:
+Project ini membahas analisis statistik tingkat kemiskinan pada kabupaten/kota di Jawa Tengah tahun 2024. Analisis dilakukan untuk membandingkan persentase kemiskinan antarwilayah, menyusun ranking daerah, mengidentifikasi wilayah dengan tingkat kemiskinan tertinggi dan terendah, serta menyajikan hasil analisis melalui visualisasi data.
+Berdasarkan dataset, terdapat 35 kabupaten/kota yang dianalisis dengan rata-rata tingkat kemiskinan sebesar 10,13%.
+
+Tujuan Project:
+Menganalisis tingkat kemiskinan kabupaten/kota di Jawa Tengah tahun 2024
+Membandingkan persentase kemiskinan antarwilayah
+Menyusun ranking daerah berdasarkan tingkat kemiskinan
+Mengidentifikasi 5 daerah dengan tingkat kemiskinan tertinggi
+Mengidentifikasi 5 daerah dengan tingkat kemiskinan terendah
+Menyajikan hasil analisis dalam bentuk grafik yang mudah dipahami
+
+Dataset
+Sumber Data:
+Data Kemiskinan Kabupaten/Kota di Jawa Tengah Tahun 2024
+
+Informasi yang Digunakan:
+Variabel	Keterangan
+Kabupaten/Kota	Nama wilayah yang dianalisis
+Persentase Kemiskinan	Persentase tingkat kemiskinan setiap daerah
+Ranking Daerah	Urutan wilayah berdasarkan persentase kemiskinan
+Rata-rata Kemiskinan	Nilai rata-rata tingkat kemiskinan seluruh wilayah
+Nilai Tertinggi	Persentase kemiskinan tertinggi
+Nilai Terendah	Persentase kemiskinan terendah
+
+Tools yang Digunakan
+Microsoft Excel
+Statistik Deskriptif
+Data Visualization
+
+Metode Analisis
+Metode yang digunakan dalam project ini meliputi:
+Pengolahan data menggunakan Microsoft Excel
+Analisis statistik deskriptif
+Perbandingan persentase kemiskinan antar kabupaten/kota
+Penyusunan ranking berdasarkan tingkat kemiskinan
+Identifikasi nilai tertinggi dan terendah
+Penyajian visualisasi menggunakan grafik
+Interpretasi hasil analisis
+Tahapan Pengolahan Data
+Menginput data ke Microsoft Excel
+Menyusun tabel persentase kemiskinan kabupaten/kota
+Mengurutkan data berdasarkan tingkat kemiskinan
+Menghitung rata-rata tingkat kemiskinan
+Mengidentifikasi wilayah tertinggi dan terendah
+Membuat grafik perbandingan data
+Menarik kesimpulan dari hasil analisis
+
+Ringkasan Statistik:
+Indikator	Nilai
+Jumlah Wilayah yang Dianalisis	35 Kabupaten/Kota
+Rata-rata Tingkat Kemiskinan	10,13%
+Persentase Tertinggi	15,71%
+Daerah dengan Persentase Tertinggi	Kabupaten Kebumen
+Persentase Terendah	4,03%
+Daerah dengan Persentase Terendah	Kota Semarang
+
+Hasil Analisis:
+🔺 5 Daerah dengan Tingkat Kemiskinan Tertinggi
+Peringkat	Kabupaten/Kota	Persentase Kemiskinan
+1	Kabupaten Kebumen	15,71%
+2	Kabupaten Brebes	15,60%
+3	Kabupaten Wonosobo	15,28%
+4	Kabupaten Pemalang	14,92%
+5	Kabupaten Banjarnegara	14,71%
+🔻 5 Daerah dengan Tingkat Kemiskinan Terendah
+Peringkat	Kabupaten/Kota	Persentase Kemiskinan
+1	Kota Semarang	4,03%
+2	Kota Salatiga	4,57%
+3	Kota Magelang	5,94%
+4	Kabupaten Jepara	6,09%
+5	Kota Pekalongan	6,71%
+Grafik pada project ini menampilkan perbandingan lima daerah dengan tingkat kemiskinan tertinggi dan lima daerah dengan tingkat kemiskinan terendah di Jawa Tengah tahun 2024.
+
+Insight Utama:
+Kabupaten Kebumen memiliki tingkat kemiskinan tertinggi sebesar 15,71%.
+Kabupaten Brebes dan Kabupaten Wonosobo juga termasuk wilayah dengan persentase kemiskinan relatif tinggi.
+Kota Semarang memiliki tingkat kemiskinan terendah sebesar 4,03%.
+Selisih antara nilai tertinggi dan terendah mencapai 11,68 poin persentase.
+Perbedaan tersebut menunjukkan adanya variasi kondisi sosial ekonomi yang cukup besar antarwilayah di Jawa Tengah.
+
+Visualisasi Data
+Visualisasi yang ditampilkan dalam project ini meliputi:
+Grafik 5 kabupaten/kota dengan tingkat kemiskinan tertinggi
+Grafik 5 kabupaten/kota dengan tingkat kemiskinan terendah
+Perbandingan ranking dan persentase kemiskinan antarwilayah
+Visualisasi digunakan untuk membantu pembaca memahami perbedaan tingkat kemiskinan antar daerah secara lebih cepat dan informatif.
+
+Kesimpulan:
+Berdasarkan hasil analisis, tingkat kemiskinan kabupaten/kota di Jawa Tengah tahun 2024 memiliki perbedaan yang cukup jelas. Kabupaten Kebumen menjadi daerah dengan tingkat kemiskinan tertinggi sebesar 15,71%, sedangkan Kota Semarang menjadi daerah dengan tingkat kemiskinan terendah sebesar 4,03%.
+Dengan rata-rata tingkat kemiskinan sebesar 10,13%, hasil analisis ini menunjukkan bahwa masih terdapat kesenjangan kondisi ekonomi antarwilayah. Analisis statistik dan visualisasi data dapat membantu memahami kondisi tersebut secara lebih terstruktur.
+
+Skill yang Dipelajari
+Melalui project ini, saya mengembangkan kemampuan dalam:
+Data Analysis
+Statistik Deskriptif
+Pengolahan Data Menggunakan Microsoft Excel
+Data Visualization
+Interpretasi Data Statistik
+Analisis Data Sosial Ekonomi
+
+Author:
+Oktaviani Eka Putri
